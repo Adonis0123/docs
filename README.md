@@ -53,3 +53,9 @@ mintlify dev
 ├── introduction.mdx
 └── logo.png
 ```
+
+## 许可
+
+除另有注明的内容外，本站原创文章使用 [CC BY 4.0](LICENSE)：可以转载和改编，请署名 Adonis 并附上原文链接。
+
+译文和引用的内容归原作者所有，不在此列。例如 [Agentic Engineering 的 8 个层级](ai/levels-of-agentic-engineering.mdx) 译自 Bassim Eledath 的文章，转载前请联系原作者。
